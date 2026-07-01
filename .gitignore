@@ -1,0 +1,28 @@
+# ---- .NET ----
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+.vs/
+
+# ---- Node / frontend ----
+node_modules/
+dist/
+*.local
+
+# ---- Python / document-service ----
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# ---- Uploaded documents (runtime data) ----
+backend/src/RequirementsPlatform.Api/uploads/
+
+# ---- Environment / secrets ----
+*.env
+.env.*
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
